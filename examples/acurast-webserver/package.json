@@ -1,0 +1,16 @@
+{
+  "name": "@proof-computer/slipway-switchboard-example-acurast-webserver",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@proof-computer/slipway-runtime": "github:proof-computer/slipway-runtime-js#v0.3.0",
+    "@proof-computer/slipway-switchboard": "github:proof-computer/slipway-switchboard-js#v0.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
