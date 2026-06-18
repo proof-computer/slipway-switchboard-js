@@ -154,10 +154,10 @@ export async function runAcurastWebserverExample(
 
 async function loadBootstrapSlipwayRuntime(): Promise<BootstrapSlipwayRuntime> {
   const module = await DYNAMIC_IMPORT<{ bootstrapSlipwayRuntime?: BootstrapSlipwayRuntime }>(
-    "@proof-computer/slipway-runtime"
+    "@proof-computer/liskov-runtime"
   );
   if (typeof module.bootstrapSlipwayRuntime !== "function") {
-    throw new Error("@proof-computer/slipway-runtime did not export bootstrapSlipwayRuntime");
+    throw new Error("@proof-computer/liskov-runtime did not export bootstrapSlipwayRuntime");
   }
   return module.bootstrapSlipwayRuntime;
 }
